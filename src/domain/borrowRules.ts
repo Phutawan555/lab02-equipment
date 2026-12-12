@@ -126,7 +126,7 @@ export function addItem(items: readonly Equipment[], name: string): Equipment[] 
   return [...items, newItem];
 }
 
-/** คืน array ใหม่ที่ไม่มีอุปกรณ์ id นี้ */
+
 export function removeItem(items: readonly Equipment[], id: number): Equipment[] {
   const target = items.find((item) => item.id === id);
   if (target === undefined) {
